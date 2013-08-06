@@ -1,6 +1,6 @@
 This plugin is designed to meet the needs of administrators who would like to add their own CSS to their WordPress website. As its name implies, it is very simple, with only one field to fill in and no configuration is necessary.
 
-####Help
+####Help Topics
 
 [Installation](https://github.com/johnregan3/simple-custom-css/wiki/Installation "Installation")
 
