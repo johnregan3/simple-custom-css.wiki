@@ -4,7 +4,7 @@ This plugin is designed to meet the needs of administrators who would like to ad
 
 ####Help
 
-[Installation]( "Installation")
+[Installation](https://github.com/johnregan3/simple-custom-css/wiki/Installation "Installation")
 
 [Use]( "Use")
 
