@@ -6,7 +6,7 @@ This plugin is designed to meet the needs of administrators who would like to ad
 
 [Installation](https://github.com/johnregan3/simple-custom-css/wiki/Installation "Installation")
 
-[Use]( "Use")
+[Use](https://github.com/johnregan3/simple-custom-css/wiki/Use "Use")
 
 [Frequently Asked Questions](https://github.com/johnregan3/simple-custom-css/wiki/FAQ "FAQ")
 
