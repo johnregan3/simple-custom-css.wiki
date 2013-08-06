@@ -1,5 +1,3 @@
-##FAQ
-
 ####Will this Plugin work on my WordPress.com website?
 Sorry, this plugin is available for use only on self-hosted (WordPress.org) websites.
 
