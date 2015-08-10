@@ -45,6 +45,7 @@ In your _theme_ files (or if you're using a customized personal plugin) add the 
 ```
 function sccss_ssl_styles() {
  wp_deregister_style( 'sccss_style' );
+ wp_dequeue_style( 'sccss_style' );
  wp_register_style( 'sccss_style', 'https://yourdomain.dom/?sccss=1' );
  wp_enqueue_style( 'sccss_style' );
 }
